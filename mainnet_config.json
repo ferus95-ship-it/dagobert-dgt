@@ -1,0 +1,9 @@
+{
+    "name": "DAGOBERT",
+    "ticker": "DGT",
+    "network": "public",
+    "network_id": "dagobert-dgt-mainnet-1",
+    "consensus": "pow",
+    "hash_algorithm": "sha256",
+    "version": "1.0.0"
+}

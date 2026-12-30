@@ -1,0 +1,4 @@
+*.bak
+*_chain.json
+mainnet_data/
+__pycache__/
